@@ -6,7 +6,7 @@ A responsive single-page e-commerce web application built using React.js that al
 
 ## 🚀 Live Demo
 
-🔗 https://your-netlify-link.netlify.app
+🔗 https://dreamy-kitten-e30814.netlify.app/
 
 ---
 
@@ -16,26 +16,25 @@ A responsive single-page e-commerce web application built using React.js that al
 - 🛒 Product listing in responsive grid layout
 - 🧾 Detailed product view with description and pricing
 - ⭐ Ratings display for each product
+- 💰 Price converted from USD ($) to INR (₹)
 - 📱 Fully responsive design (mobile, tablet, desktop)
-- ⚡ Fast and smooth navigation using React Router
+- ⚡ Fast navigation using React Router
 
 ---
 
 ## 🛠️ Technologies Used
 
-- **React.js** (Create React App)
-- **JavaScript (ES6+)**
-- **HTML5 & CSS3**
-- **Bootstrap** (for styling and responsiveness)
-- **React Router DOM** (for navigation)
-- **Git & GitHub** (version control)
-- **Netlify** (deployment)
+- React.js (Create React App)
+- JavaScript (ES6+)
+- HTML5 & CSS3
+- Bootstrap (for styling and responsiveness)
+- React Router DOM (for navigation)
+- Git & GitHub (version control)
+- Netlify (deployment)
 
 ---
 
 ## 🌐 API Used
-
-Data is fetched from:
 
 👉 https://fakestoreapi.com/products
 
@@ -48,42 +47,38 @@ Data is fetched from:
 
 ### 🔹 Component-Based Structure
 
-The app is divided into reusable components:
-
+- Navbar.js  
+- ProductList.js  
+- ProductCard.js  
+- ProductDetail.js  
 
 ---
 
 ### 🔹 State Management
 
-- Used React Hooks:
-  - `useState` → to manage products, search input, loading, and error states
-  - `useEffect` → to fetch data from API
-
-- No external state management library (Redux) used to keep the app simple and lightweight
+- useState → manage products, search, loading, error  
+- useEffect → fetch API data  
 
 ---
 
 ### 🔹 Routing
 
-- Implemented using **React Router DOM**
-- Routes:
-  - `/` → Product list
-  - `/product/:id` → Product detail page
+- `/` → Product List  
+- `/product/:id` → Product Detail  
 
 ---
 
 ### 🔹 Debounced Search
 
-- Implemented using `setTimeout` inside `useEffect`
-- Prevents unnecessary re-rendering on every keystroke
-- Improves performance and user experience
+- Implemented using `setTimeout`
+- Improves performance by reducing unnecessary updates
 
 ---
 
 ### 🔹 Currency Conversion
 
-- Converted USD prices to INR (₹) using a fixed rate
-- Used `toLocaleString("en-IN")` for proper formatting
+- USD → INR using fixed rate  
+- Used `toLocaleString("en-IN")`  
 
 ---
 
@@ -92,6 +87,78 @@ The app is divided into reusable components:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/store-app.git
+git clone https://github.com/ParidhiGoel26/store-app.git
 cd store-app
-#
+```
+
+---
+
+### 2️⃣ Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+### 3️⃣ Run the Application
+
+```bash
+npm start
+```
+
+Runs on: http://localhost:3000
+
+---
+
+### 4️⃣ Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 📁 Folder Structure
+
+```
+src/
+  components/
+    Navbar.js
+    ProductList.js
+    ProductCard.js
+    ProductDetail.js
+  App.js
+  index.js
+```
+
+---
+
+## ⚠️ Deployment Note
+
+- Deployed using Netlify  
+- Added `_redirects` file:
+
+```
+/*    /index.html   200
+```
+
+---
+
+## 🙌 Conclusion
+
+This project demonstrates:
+
+- React development  
+- API integration  
+- Component-based architecture  
+- Responsive UI  
+- Deployment workflow  
+
+---
+
+## 👩‍💻 Author
+
+**Paridhi Goel**
+
+GitHub: https://github.com/ParidhiGoel26
