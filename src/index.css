@@ -11,3 +11,55 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+}
+/* Card base */
+.colorful-card {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+}
+
+/* Hover effect */
+.colorful-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Price styling */
+.price-tag {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ff5722;
+}
+
+/* Rating styling */
+.rating {
+  color: #ffc107;
+  font-weight: 500;
+}
+
+/* Button styling */
+.view-btn {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+}
+.colorful-navbar {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+}
